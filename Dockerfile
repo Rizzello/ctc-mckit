@@ -6,7 +6,7 @@ COPY composer.json composer.lock ./
 
 RUN composer install --no-dev --no-interaction --no-progress --prefer-dist --optimize-autoloader --no-scripts
 
-FROM php:8.5-fpm-alpine AS app
+FROM php:8.6-fpm-alpine AS app
 
 WORKDIR /var/www/html
 
